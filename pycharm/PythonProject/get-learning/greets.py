@@ -1,4 +1,0 @@
-greetings =['hello',
-            'hi',
-            'hey'
-]
